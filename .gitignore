@@ -1,0 +1,6 @@
+node_modules
+dist
+# Build artifacts
+.pnpm-store
+dist
+node_modules
